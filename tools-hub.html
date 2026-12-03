@@ -2,7 +2,7 @@
 layout: default
 title: Tools
 permalink: /index-tool/
-description: "Nine free interactive trackers on Indian and global healthcare data: C-section rates by state, fertility transition (NFHS-6), rural CHC specialist vacancy, autism prevalence, digital health adoption, health financing by tier, a 180-country financing atlas, and nine health economics lenses applied to the same decision."
+description: "Ten free interactive trackers on Indian and global healthcare data: state-wise cancer cases, deaths and day care cancer centres, C-section rates by state, fertility transition (NFHS-6), rural CHC specialist vacancy, autism prevalence, digital health adoption, health financing by tier, a 180-country financing atlas, and nine health economics lenses applied to the same decision."
 ---
 <section class="tools-head">
   <p class="eyebrow">INTERACTIVE TOOLS</p>
@@ -24,7 +24,13 @@ description: "Nine free interactive trackers on Indian and global healthcare dat
     <div class="tool-count" id="toolCount"></div>
   </div>
 <section class="tools-grid">
-  <a class="tool-card tc-valuelens" data-cat="financing measurement" href="/tools/value-lens/">
+  <a class="tool-card tc-cancer" data-cat="measurement access" href="/tools/india-cancer/">
+    <div class="tool-card-top"><span class="tool-badge">New &middot; Data explorer</span><span class="tool-meta">36 states and UTs &middot; ICMR, IARC, NFHS-6</span></div>
+    <h2>India Cancer Intelligence Dashboard</h2>
+    <p>Estimated cancer cases and deaths for every state, cancer types, registry evidence, tobacco and insurance, and day care cancer centres. Every number keeps its source, year and definition. Companion to Edition 86.</p>
+    <span class="tool-go">Open the dashboard &rarr;</span>
+  </a>
+    <a class="tool-card tc-valuelens" data-cat="financing measurement" href="/tools/value-lens/">
     <div class="tool-card-top"><span class="tool-badge">Calculator</span><span class="tool-meta">9 lenses</span></div>
     <h2>The Value Lens</h2>
     <p>Nine ways to ask whether a health intervention is worth it. Enter two options and every lens judges them at once: cost-effectiveness, cost-utility, cost-benefit, budget impact, ROI and more. They disagree, and where they disagree is the decision.</p>
@@ -149,6 +155,7 @@ description: "Nine free interactive trackers on Indian and global healthcare dat
   .tc-fourindia { background: linear-gradient(135deg, #1B3A4B, #37B68A); }
   .tc-valuechain { background: linear-gradient(135deg, #0FA3A3, #E08A3C); }
   .tc-financing { background: linear-gradient(135deg, #1B3A4B, #2E7CB8); }
+  .tc-cancer { background: linear-gradient(135deg, #C2553B, #1B3A4B); }
   .tc-valuelens { background: linear-gradient(135deg, #7A5378, #0FA3A3); }
   .tool-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .tool-badge { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.2); padding: 4px 12px; border-radius: 999px; }
