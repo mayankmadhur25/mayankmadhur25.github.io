@@ -9,7 +9,7 @@ sitemap: true
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Does better access to treatment close the TB gap? · Research · Healthcare Pulse</title>
-<meta name="description" content="A two-group TB model (SEIR) by Mayank Madhur for his MSc in Applied Mathematics: better treatment access cuts TB spread by 43% and closes about half the gap between groups, but a 3.3-fold gap survives.">
+<meta name="description" content="A two-group TB model (SEIR) by Mayank Madhur: better treatment access cuts TB spread by 43% and closes about half the gap between groups, but a 3.3-fold gap survives.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -330,6 +330,30 @@ sitemap: true
   .tb .tbl-scroll + .tbl-scroll{margin-top:14px}
   @media(max-width:760px){.tb .eq,.tb .calc{grid-template-columns:1fr}}
 </style>
+
+<style>
+  :root{--paper:#FAFDFD;--paper-2:#E7F5F4;--line:#E2EDED;--ink:#173441;--ink-soft:#37505B;
+    --marigold:#0FA3A3;--marigold-2:#2E7CB8;--teal-deep:#1B3A4B;--coral:#C2553B;
+    --grad:linear-gradient(135deg,#0FA3A3 0%,#2E7CB8 100%)}
+  body{background:var(--paper)}
+  .masthead{background:var(--paper);color:var(--teal-deep);border-bottom:1px solid var(--line)}
+  .masthead::after{display:none}
+  .mast-inner{padding:34px 24px 30px}
+  .masthead .eyebrow{display:inline-block;background:var(--paper-2);color:#0FA3A3;padding:6px 12px;border-radius:999px;letter-spacing:2px}
+  h1.title{color:#1B3A4B;font-weight:800;letter-spacing:-.02em;line-height:1.08}
+  h1.title em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .subtitle{color:var(--ink-soft);max-width:70ch}
+  main.tb .answer{background:var(--grad)}
+  main.tb .answer .eyebrow{color:#fff;opacity:.9;background:none;padding:0}
+  .sec-head .eyebrow{color:#0FA3A3}
+  .stat::before{background:var(--grad)}
+  .card .kicker,.tb .step .k{color:#2E7CB8}
+  .tb .step{border-left-color:#0FA3A3}
+  .tb .find .n{background:var(--grad)}
+  thead th{background:#1B3A4B}
+  footer{background:#1B3A4B}
+  [data-theme="dark"] body{background:#0F1B22}
+</style>
 </head>
 <body>
 
@@ -389,17 +413,11 @@ sitemap: true
 
 <header class="masthead">
   <div class="mast-inner">
-    <div class="eyebrow">Research in progress · MSc Applied Mathematics</div>
+    <div class="eyebrow">Research in progress</div>
     <div class="mast-grid">
       <div>
         <h1 class="title">Does better access to treatment <em>close the TB gap?</em></h1>
         <p class="subtitle">An equity-oriented two-group TB model (SEIR) that includes a social determinant of health. Urban and rural groups, one lever changed at a time, worked out by hand and then solved on a computer.</p>
-      </div>
-      <div class="mast-meta">
-        <b>Mayank Madhur</b>
-        <span>MSc Applied Mathematics, CDOE, Parul University</span>
-        <span>Supervised by Ms Ranjana Yadav</span>
-        <span style="color:var(--marigold)">Seminar, semester 3 · December 2026</span>
       </div>
     </div>
   </div>
@@ -555,7 +573,7 @@ Solved in Python with SciPy solve_ivp, LSODA method.</pre></div><p class="takeaw
       <div class="chart-card">
         <h3>Better clinics always lower the spread</h3>
         <p class="csub">R₀ as group 2's cure rate rises, all else unchanged</p>
-        <svg class="chart-svg" viewBox="0 0 660 292" role="img" aria-label="R0 falls as group 2 cure rate rises: 3.42 at 0.30, 2.76 now at 0.40, 1.57 at 0.80 which equals group 1, 1.00 at 1.39 where TB stops, 0.86 at 2.00."><line class="axis" x1="60" y1="230" x2="630" y2="230"/><line class="grid" x1="60" y1="195" x2="630" y2="195"/><text class="lbl" x="50" y="199" text-anchor="end">1</text><line class="grid" x1="60" y1="136" x2="630" y2="136"/><text class="lbl" x="50" y="140" text-anchor="end">2</text><line class="grid" x1="60" y1="77" x2="630" y2="77"/><text class="lbl" x="50" y="81" text-anchor="end">3</text><line x1="60" y1="195" x2="630" y2="195" stroke="#C2563F" stroke-width="1.5" stroke-dasharray="6 4"/><text x="66" y="211" text-anchor="start" font-size="11.5" fill="#9c3d29">Below 1: TB dies out</text><polyline fill="none" stroke="#0FA3A3" stroke-width="3" points="89,52 119,91 178,136 237,161 296,177 411,195 591,203"/><circle cx="89" cy="52" r="5" fill="#1B3A4B"/><text class="val" x="97" y="44">3.42</text><text class="lbl" x="89" y="248" text-anchor="middle">0.30</text><circle cx="119" cy="91" r="5" fill="#1B3A4B"/><text class="val" x="127" y="83">2.76</text><text class="lbl" x="119" y="248" text-anchor="middle">0.40</text><text x="119" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--marigold-2)">now</text><circle cx="178" cy="136" r="5" fill="#1B3A4B"/><text class="val" x="186" y="128">2.00</text><text class="lbl" x="178" y="248" text-anchor="middle">0.60</text><circle cx="237" cy="161" r="5" fill="#1B3A4B"/><text class="val" x="245" y="153">1.57</text><text class="lbl" x="237" y="248" text-anchor="middle">0.80</text><text x="237" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--marigold-2)">same as group 1</text><circle cx="296" cy="177" r="5" fill="#1B3A4B"/><text class="val" x="304" y="169">1.30</text><text class="lbl" x="296" y="248" text-anchor="middle">1.00</text><circle cx="411" cy="195" r="5" fill="#1B3A4B"/><text class="val" x="419" y="187">1.00</text><text class="lbl" x="411" y="248" text-anchor="middle">1.39</text><text x="411" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--marigold-2)">TB stops</text><circle cx="591" cy="203" r="5" fill="#1B3A4B"/><text class="val" x="599" y="195">0.86</text><text class="lbl" x="591" y="248" text-anchor="middle">2.00</text><text class="lbl" x="345" y="284" text-anchor="middle">Group 2 cure rate per year (γ₂)</text></svg>
+        <svg class="chart-svg" viewBox="0 0 660 292" role="img" aria-label="R0 falls as group 2 cure rate rises: 3.42 at 0.30, 2.76 now at 0.40, 1.57 at 0.80 which equals group 1, 1.00 at 1.39 where TB stops, 0.86 at 2.00."><line class="axis" x1="60" y1="230" x2="630" y2="230"/><line class="grid" x1="60" y1="195" x2="630" y2="195"/><text class="lbl" x="50" y="199" text-anchor="end">1</text><line class="grid" x1="60" y1="136" x2="630" y2="136"/><text class="lbl" x="50" y="140" text-anchor="end">2</text><line class="grid" x1="60" y1="77" x2="630" y2="77"/><text class="lbl" x="50" y="81" text-anchor="end">3</text><line x1="60" y1="195" x2="630" y2="195" stroke="#C2563F" stroke-width="1.5" stroke-dasharray="6 4"/><text x="66" y="211" text-anchor="start" font-size="11.5" fill="#9c3d29">Below 1: TB dies out</text><polyline fill="none" stroke="#0FA3A3" stroke-width="3" points="89,52 119,91 178,136 237,161 296,177 411,195 591,203"/><circle cx="89" cy="52" r="5" fill="#1B3A4B"/><text class="val" x="97" y="44">3.42</text><text class="lbl" x="89" y="248" text-anchor="middle">0.30</text><circle cx="119" cy="91" r="5" fill="#1B3A4B"/><text class="val" x="127" y="83">2.76</text><text class="lbl" x="119" y="248" text-anchor="middle">0.40</text><text x="119" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--teal-3)">now</text><circle cx="178" cy="136" r="5" fill="#1B3A4B"/><text class="val" x="186" y="128">2.00</text><text class="lbl" x="178" y="248" text-anchor="middle">0.60</text><circle cx="237" cy="161" r="5" fill="#1B3A4B"/><text class="val" x="245" y="153">1.57</text><text class="lbl" x="237" y="248" text-anchor="middle">0.80</text><text x="237" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--teal-3)">same as group 1</text><circle cx="296" cy="177" r="5" fill="#1B3A4B"/><text class="val" x="304" y="169">1.30</text><text class="lbl" x="296" y="248" text-anchor="middle">1.00</text><circle cx="411" cy="195" r="5" fill="#1B3A4B"/><text class="val" x="419" y="187">1.00</text><text class="lbl" x="411" y="248" text-anchor="middle">1.39</text><text x="411" y="264" text-anchor="middle" font-size="11" font-weight="600" fill="var(--teal-3)">TB stops</text><circle cx="591" cy="203" r="5" fill="#1B3A4B"/><text class="val" x="599" y="195">0.86</text><text class="lbl" x="591" y="248" text-anchor="middle">2.00</text><text class="lbl" x="345" y="284" text-anchor="middle">Group 2 cure rate per year (γ₂)</text></svg>
         <p class="csrc">Equal clinics take R₀ to 1.57. Stopping TB through clinics alone would need a cure rate of 1.39, about three and a half times today's.</p>
       </div>
     </div>
@@ -622,7 +640,7 @@ Solved in Python with SciPy solve_ivp, LSODA method.</pre></div><p class="takeaw
 <footer>
   <div class="wrap">
     <div><b>Does better access to treatment close the TB gap?</b> · Two-group SEIR model with a social determinant of health</div>
-    <div>Mayank Madhur · MSc Applied Mathematics, Parul University · Work in progress</div>
+    <div>Healthcare Pulse · Research · Work in progress</div>
   </div>
 </footer>
 
