@@ -2,7 +2,7 @@
 layout: default
 title: Tools
 permalink: /index-tool/
-description: "Ten free interactive trackers on Indian and global healthcare data: state-wise cancer cases, deaths and day care cancer centres, C-section rates by state, fertility transition (NFHS-6), rural CHC specialist vacancy, autism prevalence, digital health adoption, health financing by tier, a 180-country financing atlas, and nine health economics lenses applied to the same decision."
+description: "Eleven free interactive trackers on Indian and global healthcare data: every Indian pharma acquisition in the 12 months to 8 December 2026, state-wise cancer cases, deaths and day care cancer centres, C-section rates by state, fertility transition (NFHS-6), rural CHC specialist vacancy, autism prevalence, digital health adoption, health financing by tier, a 180-country financing atlas, and nine health economics lenses applied to the same decision."
 ---
 <section class="tools-head">
   <p class="eyebrow">INTERACTIVE TOOLS</p>
@@ -19,13 +19,20 @@ description: "Ten free interactive trackers on Indian and global healthcare data
       <button data-c="access" aria-pressed="false" type="button">Access</button>
       <button data-c="measurement" aria-pressed="false" type="button">Measurement</button>
       <button data-c="digital" aria-pressed="false" type="button">Digital health</button>
+      <button data-c="pharma" aria-pressed="false" type="button">Pharma</button>
     </div>
     <div class="tool-search"><input id="toolSearch" type="search" placeholder="Search tools…" aria-label="Search tools"></div>
     <div class="tool-count" id="toolCount"></div>
   </div>
 <section class="tools-grid">
+  <a class="tool-card tc-pharmadeals" data-cat="pharma" href="/tools/pharma-deals/">
+    <div class="tool-card-top"><span class="tool-badge">New &middot; Tracker</span><span class="tool-meta">47 deals &middot; to 8 Dec 2026</span></div>
+    <h2>Indian Pharma Acquisitions Tracker</h2>
+    <p>Every acquisition by an India-based pharma, API or CDMO company in the 12 months to 8 December 2026. Filter by strategy box, status and country, and open any deal for its profile, pros and cons, and who gains what. Companion to Edition 87.</p>
+    <span class="tool-go">Open the tracker &rarr;</span>
+  </a>
   <a class="tool-card tc-cancer" data-cat="measurement access" href="/tools/india-cancer/">
-    <div class="tool-card-top"><span class="tool-badge">New &middot; Data explorer</span><span class="tool-meta">36 states and UTs &middot; ICMR, IARC, NFHS-6</span></div>
+    <div class="tool-card-top"><span class="tool-badge">Data explorer</span><span class="tool-meta">36 states and UTs &middot; ICMR, IARC, NFHS-6</span></div>
     <h2>India Cancer Intelligence Dashboard</h2>
     <p>Estimated cancer cases and deaths for every state, cancer types, registry evidence, tobacco and insurance, and day care cancer centres. Every number keeps its source, year and definition. Companion to Edition 86.</p>
     <span class="tool-go">Open the dashboard &rarr;</span>
@@ -155,6 +162,7 @@ description: "Ten free interactive trackers on Indian and global healthcare data
   .tc-fourindia { background: linear-gradient(135deg, #1B3A4B, #37B68A); }
   .tc-valuechain { background: linear-gradient(135deg, #0FA3A3, #E08A3C); }
   .tc-financing { background: linear-gradient(135deg, #1B3A4B, #2E7CB8); }
+  .tc-pharmadeals { background: linear-gradient(135deg, #1B3A4B, #0FA3A3); }
   .tc-cancer { background: linear-gradient(135deg, #C2553B, #1B3A4B); }
   .tc-valuelens { background: linear-gradient(135deg, #7A5378, #0FA3A3); }
   .tool-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
