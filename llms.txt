@@ -25,6 +25,7 @@ Site: https://mayankmadhur.in
 
 ## Recent editions
 
+- [Edition 87: Indian Pharma Bought Scale in 2026](https://mayankmadhur.in/edition-87-pharma-acquisitions.html): 47 acquisitions by Indian pharma companies in 2026. 95% of the ₹81,100 crore agreed bought businesses that already sell; Sun–Organon and Torrent–JB are 78%. Interactive 2x2 with a profile of all 41 deals, every buyer's Q2 FY27 results, and the full deal list with sources.
 - [Edition 86: Is India the World's Cancer Capital?](https://mayankmadhur.in/edition-86-india-cancer-capital.html): IARC GLOBOCAN 2024 data shows India third by new cancer cases but about half the world average on age-adjusted risk; 45.5% of the world's mouth cancer; 58 deaths per 100 cases against 47 worldwide; day care cancer centre gaps; with the India Cancer Intelligence Dashboard (https://mayankmadhur.in/tools/india-cancer/).
 - [Edition 85: Indian Hospitals Are Paying Twice for the Same Patient Data](https://mayankmadhur.in/edition-85-paying-twice-patient-data.html): The hidden cost of staff re-entering patient data in hospitals with EMR systems, where ambient AI helps, and a 90-day pilot for hospital CIOs.
 - [Edition 84: In Public Hospitals, Digital Health Loses the Patient](https://mayankmadhur.in/edition-84-digital-health-loses-the-patient.html): How far India's public-sector digital health record follows a patient, from registration to pharmacy and the next visit; Kerala, Tamil Nadu, Delhi, Bihar and a 36-state evidence grid.
@@ -42,7 +43,6 @@ Site: https://mayankmadhur.in
 - [Edition 72: India Doesn't Have a Financing Model](https://mayankmadhur.in/edition-72-india-financing-180.html): 95 of 180 countries are mixed or segmented. Europe is the only region where the textbook models dominate, which is where they were written.
 - [Edition 71: India Reaches Almost Every Pregnant Woman Once](https://mayankmadhur.in/edition-71-mother-baby-journey.html): 95.9% see a health worker once, 65.2% complete four visits, 15.3% of toddlers eat an adequate diet. India solved arrival and still measures arrival.
 - [Edition 70: You Cannot Fix an Org Chart With an API](https://mayankmadhur.in/edition-70-swasth-bharat.html): The Swasth Bharat Portal is the right architecture. Convergence is real at the interface and absent underneath, because budgets and reporting lines did not move.
-- [Edition 68: Four Indias, One Shared Bill](https://mayankmadhur.in/edition-68-one-fix-four-indias.html): India runs four health systems under one name, each breaking at a different point in the same six-step chain. Medicines are the shared exposure.
 - [Edition 54: The Four Indias of Healthcare](https://mayankmadhur.in/edition-54-four-indias.html): Why "pan-India" is usually a lie. Four markets with different economics and failure modes.
 
 ## Key site sections
